@@ -96,4 +96,4 @@ Tenho experiência com HTML, CSS, JavaScript, PHP, Java, Python e MySQL, além d
 
 
 ### 📂 Projetos em Destaque
-- [📚 Sistema de Gestão de Biblioteca](https://github.com/Dev-VictorBllnd/Sistema-Biblioteca_py): Sistema Desktop em Python com interface moderna (ttkbootstrap) e banco de dados SQL.
+- [📚 Sistema de Gestão de Biblioteca](https://github.com/Dev-MatheusSantos/Sistema-Biblioteca_py): Sistema Desktop em Python com interface moderna (ttkbootstrap) e banco de dados SQL.
